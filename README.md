@@ -1,4 +1,4 @@
-<!-- Informações pertinentes sobre o projeto -->
+<!-- Documentação sobre o projeto -->
 
 # API de Usuarios com C# + MySQL + Docker Compose
 
